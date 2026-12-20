@@ -1,0 +1,65 @@
+contest_id,week,kickoff_et,neutral,away,away_conf,away_record,home,home_conf,home_record,proj_away,proj_home,home_win_prob,away_score,home_score,has_preview,has_box_score
+401868314,12,2026-11-19 19:00,0,Northwestern St.,Southland,0-11,SFA,Southland,10-1,5.1,52.7,0.998,0,66,1,1
+401868323,12,2026-11-19 19:00,0,Southeastern La.,Southland,5-6,Nicholls,Southland,4-7,31.7,16.2,0.163,38,10,1,1
+401856749,12,2026-11-21 12:00,0,Wofford,Southern,5-6,Ole Miss,SEC,,3.3,47.9,0.997,17,59,1,1
+401866694,12,2026-11-21 12:00,0,UAlbany,Coastal Athletic,7-4,N.C. A&T,Coastal Athletic,5-6,26.7,20.1,0.338,24,7,1,1
+401866695,12,2026-11-21 12:00,0,Hampton,Coastal Athletic,1-10,Stony Brook,Coastal Athletic,5-6,14.5,43.0,0.962,10,20,1,1
+401866697,12,2026-11-21 12:00,0,Monmouth,Coastal Athletic,8-3,Campbell,Coastal Athletic,8-3,30.0,34.1,0.602,55,49,1,1
+401866700,12,2026-11-21 12:00,0,Sacred Heart,Coastal Athletic,4-6,Merrimack,FCS Independents,5-6,24.2,24.9,0.515,35,10,1,1
+401867825,12,2026-11-21 12:00,0,Cornell,Ivy,4-5,Columbia,Ivy,4-5,30.4,22.4,0.305,45,46,1,1
+401867906,12,2026-11-21 12:00,0,Duquesne,NEC,5-5,Central Conn. St.,NEC,6-4,22.5,32.1,0.729,24,17,1,1
+401867915,12,2026-11-21 12:00,0,LIU,NEC,4-7,Robert Morris,NEC,6-5,18.8,21.9,0.579,26,22,1,1
+401867927,12,2026-11-21 12:00,0,Wagner,NEC,3-8,Stonehill,NEC,4-7,13.7,26.6,0.793,35,31,1,1
+401867965,12,2026-11-21 12:00,0,Howard,MEAC,5-6,Norfolk St.,MEAC,4-7,23.7,24.5,0.521,7,35,1,1
+401868015,12,2026-11-21 12:00,0,Fordham,Patriot,4-7,Holy Cross,Patriot,6-5,21.1,29.5,0.703,10,20,1,1
+401868039,12,2026-11-21 12:00,0,William & Mary,Patriot,4-7,Richmond,Patriot,6-5,21.2,26.8,0.637,16,17,1,1
+401868380,12,2026-11-21 12:00,0,Furman,Southern,3-8,VMI,Southern,0-11,33.5,10.5,0.075,35,3,1,1
+401872619,12,2026-11-21 12:00,0,Penn,Ivy,4-5,Princeton,Ivy,6-3,15.3,25.3,0.736,19,12,1,1
+401872643,12,2026-11-21 12:00,0,New Haven,NEC,3-8,Mercyhurst,NEC,1-10,23.4,25.3,0.55,13,31,1,1
+401868032,12,2026-11-21 12:30,0,Lehigh,Patriot,9-2,Lafayette,Patriot,4-6,33.1,19.1,0.188,51,48,1,1
+401856750,12,2026-11-21 13:00,0,Tennessee Tech,Southern,9-2,Mississippi St.,SEC,,14.1,41.4,0.956,16,34,1,1
+401866698,12,2026-11-21 13:00,0,Elon,Coastal Athletic,6-5,Towson,Coastal Athletic,3-8,22.0,24.0,0.549,24,28,1,1
+401866699,12,2026-11-21 13:00,0,New Hampshire,Coastal Athletic,4-7,Maine,Coastal Athletic,1-9,22.7,21.9,0.48,24,21,1,1
+401867812,12,2026-11-21 13:00,0,Brown,Ivy,6-3,Dartmouth,Ivy,4-5,22.2,25.1,0.571,7,17,1,1
+401867854,12,2026-11-21 13:00,0,South Dakota,MVFC,8-3,Illinois St.,MVFC,8-3,26.7,25.7,0.475,10,3,1,1
+401867998,12,2026-11-21 13:00,0,Colgate,Patriot,6-5,Bucknell,Patriot,1-10,30.4,12.3,0.126,21,20,1,1
+401868021,12,2026-11-21 13:00,0,Georgetown,Patriot,3-6,Villanova,Patriot,6-5,15.3,35.2,0.894,13,34,1,1
+401868178,12,2026-11-21 13:00,0,Charleston So.,OVC,4-7,Eastern Ill.,OVC,3-8,19.5,21.9,0.562,17,20,1,1
+401868218,12,2026-11-21 13:00,0,Morehead St.,Pioneer,3-8,Butler,Pioneer,9-2,10.9,41.2,0.97,7,24,1,1
+401868226,12,2026-11-21 13:00,0,Marist,Pioneer,5-6,Davidson,Pioneer,4-7,30.4,18.7,0.229,35,7,1,1
+401868253,12,2026-11-21 13:00,0,Dayton,Pioneer,9-1,Presbyterian,Pioneer,4-6,35.6,18.2,0.135,27,11,1,1
+401868304,12,2026-11-21 13:00,0,Alabama A&M,SWAC,8-3,Mississippi Val.,SWAC,3-8,38.6,15.2,0.071,51,19,1,1
+401868396,12,2026-11-21 13:00,0,The Citadel,Southern,3-8,Western Caro.,Southern,6-5,21.5,32.5,0.758,23,38,1,1
+401866696,12,2026-11-21 13:20,0,Rhode Island,Coastal Athletic,5-6,Bryant,Coastal Athletic,7-4,23.9,23.2,0.48,7,28,1,1
+401867959,12,2026-11-21 13:30,0,Delaware St.,MEAC,6-5,South Carolina St.,MEAC,9-2,19.1,34.1,0.828,16,26,1,1
+401868193,12,2026-11-21 13:30,0,Tennessee St.,OVC,3-8,Gardner-Webb,OVC,3-8,13.7,28.8,0.831,16,12,1,1
+401856746,12,2026-11-21 14:00,0,Chattanooga,Southern,7-4,Alabama,SEC,,-1.3,45.0,0.997,0,47,1,1
+401867873,12,2026-11-21 14:00,0,UNI,MVFC,4-6,Murray St.,MVFC,2-9,34.7,20.7,0.188,14,51,1,1
+401867881,12,2026-11-21 14:00,0,Southern Ill.,MVFC,5-6,North Dakota,MVFC,7-4,18.8,33.5,0.824,23,28,1,1
+401867971,12,2026-11-21 14:00,0,Morgan St.,MEAC,6-5,N.C. Central,MEAC,5-6,22.3,28.4,0.653,31,41,1,1
+401868059,12,2026-11-21 14:00,0,Eastern Ky.,UAC,3-8,Abilene Christian,UAC,6-5,18.3,35.7,0.864,44,25,1,1
+401868117,12,2026-11-21 14:00,0,Montana,Big Sky,8-3,Montana St.,Big Sky,10-1,24.9,37.5,0.789,16,42,1,1
+401868203,12,2026-11-21 14:00,0,UT Martin,OVC,5-6,Southeast Mo. St.,OVC,7-4,20.1,30.6,0.748,51,47,1,1
+401868244,12,2026-11-21 14:00,0,West Florida,UAC,4-5,West Ga.,UAC,1-10,28.7,15.6,0.204,24,16,1,1
+401868283,12,2026-11-21 14:00,0,St. Thomas (MN),Pioneer,8-3,Valparaiso,Pioneer,5-5,28.3,22.4,0.354,13,7,1,1
+401891330,12,2026-11-21 14:00,0,Chicago State,FCS Independents,3-7,Southern Utah,Big Sky,5-6,15.9,43.1,0.956,3,65,1,1
+401867864,12,2026-11-21 15:00,0,Indiana St.,MVFC,2-9,South Dakota St.,MVFC,9-2,10.5,44.8,0.983,13,52,1,1
+401868167,12,2026-11-21 15:00,0,Utah Tech,Big Sky,1-10,Weber St.,Big Sky,7-4,18.5,38.2,0.893,24,31,1,1
+401868208,12,2026-11-21 15:00,0,Western Ill.,OVC,7-4,Lindenwood,OVC,5-5,31.3,25.3,0.351,41,7,1,1
+401868352,12,2026-11-21 15:00,0,ETSU,Southern,7-4,Mercer,Southern,9-2,23.6,30.4,0.667,25,28,1,1
+401868353,12,2026-11-21 15:00,0,Prairie View,SWAC,6-5,Alabama St.,SWAC,6-4,23.2,23.3,0.502,45,10,1,1
+401868365,12,2026-11-21 15:00,0,Jackson St.,SWAC,7-3,Alcorn,SWAC,6-5,31.2,28.7,0.436,54,40,1,1
+401868941,12,2026-11-21 15:00,0,Ark.-Pine Bluff,SWAC,6-4,Texas Southern,SWAC,3-7,33.3,23.7,0.269,42,17,1,1
+401856747,12,2026-11-21 15:30,0,Samford,Southern,4-7,Auburn,SEC,,1.4,45.4,0.996,17,59,1,1
+401867844,12,2026-11-21 15:30,1,Yale,Ivy,5-4,Harvard,Ivy,8-1,22.7,27.8,0.628,20,17,1,1
+401868947,12,2026-11-21 15:30,1,Florida A&M,SWAC,3-8,Bethune-Cookman,SWAC,5-6,27.3,23.7,0.409,27,14,1,1
+401868083,12,2026-11-21 16:00,0,Cal Poly,Big Sky,4-7,UC Davis,Big Sky,7-4,25.1,33.9,0.713,43,44,1,1
+401868092,12,2026-11-21 16:00,0,Portland St.,Big Sky,2-9,Eastern Wash.,Big Sky,3-8,27.7,38.1,0.746,40,38,1,1
+401868128,12,2026-11-21 16:00,0,Northern Colo.,Big Sky,3-8,Northern Ariz.,Big Sky,8-3,19.8,34.5,0.824,26,35,1,1
+401868234,12,2026-11-21 16:00,0,Tarleton St.,UAC,11-0,North Ala.,UAC,7-4,32.7,25.6,0.327,31,24,1,1
+401869149,12,2026-11-21 16:00,0,UIW,Southland,7-4,East Texas A&M,Southland,3-8,34.3,20.3,0.189,66,3,1,1
+401868069,12,2026-11-21 17:00,0,Austin Peay,UAC,8-3,Central Ark.,UAC,4-7,34.1,22.8,0.236,17,24,1,1
+401868294,12,2026-11-21 17:00,0,UTRGV,Southland,5-6,Houston Christian,Southland,5-6,24.4,20.2,0.395,26,14,1,1
+401868100,12,2026-11-21 18:00,0,Idaho,Big Sky,5-6,Idaho St.,Big Sky,6-5,27.4,30.6,0.581,5,19,1,1
+401869141,12,2026-11-21 19:00,0,Lamar University,Southland,9-2,McNeese,Southland,5-6,29.4,18.7,0.249,19,17,1,1
+401868287,12,2026-11-21 20:00,0,Stetson,Pioneer,1-10,San Diego,Pioneer,5-5,20.1,46.3,0.949,21,59,1,1

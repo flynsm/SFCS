@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 11,
-  "played_week": 10,
+  "week": 17,
+  "played_week": 16,
   "games_weeks": [
     1,
     2,
@@ -13,25 +13,18 @@
     8,
     9,
     10,
-    11
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
   ],
   "products": [
     "ratings_fcs",
     "resume_rating_fcs_top30",
-    "unit_improvers_fcs",
-    "title_odds_big_sky",
-    "title_odds_coastal_athletic",
-    "title_odds_ivy",
-    "title_odds_meac",
-    "title_odds_mvfc",
-    "title_odds_nec",
-    "title_odds_ovc",
-    "title_odds_patriot",
-    "title_odds_pioneer",
-    "title_odds_southern",
-    "title_odds_southland",
-    "title_odds_swac",
-    "title_odds_uac"
+    "unit_improvers_fcs"
   ],
-  "updated": "2026-11-12T19:19:15Z"
+  "updated": "2026-12-20T15:21:23Z"
 }
