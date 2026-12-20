@@ -29,6 +29,11 @@
     d ? d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }) : "";
   const whole = (v) => (v == null ? "–" : Math.round(v));
 
+  // FCS playoff rounds are numbered as weeks; show them by round instead.
+  const ROUNDS = { 13: "Rd 1", 14: "Rd 2", 15: "QF", 16: "SF" };
+  const chipLabel = (w) => ROUNDS[w] ?? `Wk ${w}`;
+  const weekName = (w) => ROUNDS[w] ?? `Week ${w}`;
+
   function initials(name) {
     const words = name.replace(/[.'’()]/g, "").split(/[\s&-]+/).filter(Boolean);
     return (words.length === 1 ? words[0].slice(0, 3) : words.map((w) => w[0]).join("").slice(0, 3)).toUpperCase();
@@ -112,7 +117,7 @@
 
   function renderChips() {
     el.weeks.innerHTML = latest.games_weeks
-      .map((w) => `<button type="button" data-week="${w}"${w === state.week ? ' aria-pressed="true"' : ""}>Wk ${w}</button>`)
+      .map((w) => `<button type="button" data-week="${w}"${w === state.week ? ' aria-pressed="true"' : ""}>${chipLabel(w)}</button>`)
       .join("");
 
     // Conferences that appear this week, in site order.
@@ -132,9 +137,9 @@
 
   function render() {
     const label = state.week === latest.week ? " · This week" : state.week === latest.played_week ? " · Last week" : "";
-    el.eyebrow.textContent = `${latest.season} Season · Week ${state.week}${label}`;
-    el.title.textContent = `Week ${state.week} Games`;
-    document.title = `Week ${state.week} Games · SFCS`;
+    el.eyebrow.textContent = `${latest.season} Season · ${weekName(state.week)}${label}`;
+    el.title.textContent = `${weekName(state.week)} Games`;
+    document.title = `${weekName(state.week)} Games · SFCS`;
     renderChips();
 
     const shown = (state.conf === "all"
