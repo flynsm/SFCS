@@ -138,8 +138,9 @@
   function render() {
     const label = state.week === latest.week ? " · This week" : state.week === latest.played_week ? " · Last week" : "";
     el.eyebrow.textContent = `${latest.season} Season · ${weekName(state.week)}${label}`;
-    el.title.textContent = `${weekName(state.week)} Games`;
-    document.title = `${weekName(state.week)} Games · SFCS`;
+    const heading = state.week === 17 ? "Championship Game" : `${weekName(state.week)} Games`;
+    el.title.textContent = heading;
+    document.title = `${heading} · SFCS`;
     renderChips();
 
     const shown = (state.conf === "all"
