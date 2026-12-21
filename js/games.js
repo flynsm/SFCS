@@ -30,7 +30,7 @@
   const whole = (v) => (v == null ? "–" : Math.round(v));
 
   // FCS playoff rounds are numbered as weeks; show them by round instead.
-  const ROUNDS = { 13: "Rd 1", 14: "Rd 2", 15: "QF", 16: "SF" };
+  const ROUNDS = { 13: "Rd 1", 14: "Rd 2", 15: "QF", 16: "SF", 17: "Championship" };
   const chipLabel = (w) => ROUNDS[w] ?? `Wk ${w}`;
   const weekName = (w) => ROUNDS[w] ?? `Week ${w}`;
 
@@ -138,8 +138,9 @@
   function render() {
     const label = state.week === latest.week ? " · This week" : state.week === latest.played_week ? " · Last week" : "";
     el.eyebrow.textContent = `${latest.season} Season · ${weekName(state.week)}${label}`;
-    el.title.textContent = `${weekName(state.week)} Games`;
-    document.title = `${weekName(state.week)} Games · SFCS`;
+    const heading = state.week === 17 ? "Championship Game" : `${weekName(state.week)} Games`;
+    el.title.textContent = heading;
+    document.title = `${heading} · SFCS`;
     renderChips();
 
     const shown = (state.conf === "all"
