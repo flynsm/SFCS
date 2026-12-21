@@ -30,7 +30,7 @@
   const whole = (v) => (v == null ? "–" : Math.round(v));
 
   // FCS playoff rounds are numbered as weeks; show them by round instead.
-  const ROUNDS = { 13: "Rd 1", 14: "Rd 2", 15: "QF", 16: "SF" };
+  const ROUNDS = { 13: "Rd 1", 14: "Rd 2", 15: "QF", 16: "SF", 17: "Championship" };
   const chipLabel = (w) => ROUNDS[w] ?? `Wk ${w}`;
   const weekName = (w) => ROUNDS[w] ?? `Week ${w}`;
 
